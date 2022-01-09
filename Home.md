@@ -20,4 +20,9 @@ it makes ```.clasprc.json``` file.<br>
 ### 2
 tiemzone changes ```"Asia/Tokyo"``` in ```appsscript.json``` .
 
-
+### 3
+```
+echo "{}" > package.json
+```
+because [this problem](https://github.com/google/clasp/issues/875) occurs.<br>
+I don't know that this solution is correct.
