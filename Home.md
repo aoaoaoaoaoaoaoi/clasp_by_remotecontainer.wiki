@@ -8,9 +8,16 @@ https://www.oit.ac.jp/rd/labs/kobayashi-lab/~yagshi/gasts.html<br>
 https://tech.actindi.net/2018/09/10/083314<br>
 https://qiita.com/mackeyTA/items/7fe1552b359c4c145d6b
 
+### 1
 [clasp](https://github.com/google/clasp)
 ```
 clasp login --no-localhost
 ```
-it makes .clasprc.json file.
-```--no-localhost``` for docker environment.
+it makes ```.clasprc.json``` file.<br>
+```--no-localhost``` for docker environment.<br>
+```.clasprc.json``` should be under ```work``` directory.
+
+### 2
+tiemzone changes ```"Asia/Tokyo"``` in ```appsscript.json``` .
+
+
