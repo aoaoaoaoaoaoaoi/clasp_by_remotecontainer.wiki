@@ -26,3 +26,6 @@ echo "{}" > package.json
 ```
 because [this problem](https://github.com/google/clasp/issues/875) occurs.<br>
 I don't know that this solution is correct.
+
+## others
+if I delete container, account linking is deleted?
